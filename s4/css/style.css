@@ -1,13 +1,13 @@
-* {
+/* * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-}
+} */
 
 /* .main-color{
     color: red;
 } */
-:root {
+/* :root {
     --a: red;
     --fs1: 20px;
 }
@@ -15,7 +15,7 @@
 .base-color {
     color: var(--a);
     font-family: "Edu VIC WA NT Hand", cursive;
-}
+} */
 
 /* p{ */
 /* color: var(--a) */
@@ -24,16 +24,16 @@
 } */
 
 
-div{
-    /* background-color: aquamarine;
+/* div{ */
+/* background-color: aquamarine;
     background-image: url(back.jpg); */
-    margin: 3% auto;
+/* margin: 3% auto;
     width: 30%;
-    padding: 3px;
-    /* height: 200px; */
-    aspect-ratio: 1/1;
-    /* height: 500px; */
-    border-radius: 5% 0 0 5%;
+    padding: 3px; */
+/* height: 200px; */
+/* aspect-ratio: 1/1; */
+/* height: 500px; */
+/* border-radius: 5% 0 0 5%;
     border-top: 3px solid black;
     border-bottom: 5px dotted green;
     outline: 3px solid red;
@@ -55,4 +55,33 @@ input:focus{
 }
 button:hover{
     background-color: red;
+} */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
 }
+
+div {
+    height: 200px;
+    width: 250px;
+    /* background-color: red; */
+    padding: 30px;
+    border: 5px solid black;
+}
+
+input {
+    border: none;
+    border-left: 3px solid red;
+    border-bottom: 1px solid black;
+    padding: 2px;
+}
+
+input:focus {
+    outline: none;
+    border: none;
+    border: 2px dashed green;
+    padding: 20px;
+}
+
+/* EDF2EE */
