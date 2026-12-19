@@ -1,0 +1,65 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+      font-family: "Montserrat", sans-serif;
+    line-height: 1.5;
+
+}
+input:focus{
+    outline: none;
+}
+
+/* #cards {
+    margin: 3% auto;
+    background-color: burlywood;
+}
+
+#cards div {
+    background-color: aquamarine;
+    width: 30%;
+    margin: 0 1.5%;
+    display: inline-block;
+    vertical-align: top;
+} */
+
+#subscription {
+    background-color: #CAE5F4;
+    padding: 5% 10% 0;
+}
+
+#subscription #content,
+#subscription #image {
+    width: 49%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+#subscription #image img {
+    width: 100%;
+}
+#subscription #content{
+    padding-right: 5%;
+}
+#subscription #content h2{
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-bottom: 5%;
+}
+#subscription #content form{
+    background-color: white;
+    padding: 2%;
+    margin-bottom: 4%;
+}
+#subscription #content form input{
+    border: none;
+    padding: 2%;
+    width: 70%;
+}
+#subscription #content form button{
+    padding: 2% 9%;
+    border: none;
+    color: white;
+    background-color: #FAA935;
+    border-radius: 5px;
+}
