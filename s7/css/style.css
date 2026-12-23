@@ -1,0 +1,38 @@
+*{ padding: 0; margin: 0; box-sizing: border-box; }
+a{ text-decoration: none; }
+ul{ list-style-type: none; }
+.container{
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: aquamarine;
+}
+.container-full{ 
+    width: 100%;
+    overflow: hidden;
+}
+.d-flex{
+    display: flex;
+    flex-wrap: wrap;
+    /* start end space-between space-around space-evenly center */
+    justify-content: space-evenly;
+}
+.card{
+    width:30%;
+    margin-top: 4%;
+    /* height: 10rem; */
+}
+.card:nth-child(1),.card:nth-child(5){
+    background-color: red;
+}
+.card:nth-child(2), .card:nth-child(4){
+    background-color: green;
+}
+.card:nth-child(3){
+    background-color: black;
+        height: 20rem;
+
+}
+.card:nth-child(4){
+    height: 5rem;
+}
