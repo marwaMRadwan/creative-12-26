@@ -32,6 +32,10 @@ ul {
 
 .d-flex {
     display: flex;
+    flex-wrap: wrap;
+}
+.row-gap{
+    row-gap: 2rem;
 }
 
 .justify-content-between {
@@ -60,12 +64,49 @@ ul {
 
 .card {
     position: relative;
+    transition: 1s;
+    overflow: hidden;
+}
+.transform-hover:hover{
+    transform: translateX(100px);
+    transform: translateX(50%);
+    transform: translateX(-50%);
+    transform: translateY(50%);
+    transform: translateY(-50%);
+    transform: translate(100px , 50%);
+    transform: rotate(30deg);
+    transform: rotate(-90deg);
+    transform: skewX(30deg);
+    transform: skewX(-30deg);
+    transform: skewY(30deg);
+    transform: scaleX(1.5);
+    /* transform: scaleX(0.5); */
+    transform: scaleX(0);
+    transform: scaleY(1.5);
+    transform: scaleY(0.5);
+    transform: scale(1.5);
+    /* transform: matrix(scaleX , skewY , skewX , scaleY , translateX , translateY); */
+    transform: matrix(1.3 , 0.3 , 0 , 0.5 , 100 , 100);
+}
+
+.card-img-hover img{
+    transition: 1s;
+}
+.card-img-hover:hover img{
+    transform: scaleX(1.3);
+    filter: blur(8px);
+    filter: opacity(0.4);
+    filter: sepia(1);
+    filter: brightness(50%);
+    /* filter: drop-shadow()  */
+
 }
 
 .card-link {
     position: absolute;
     top: 3%;
     left: 2%;
+    z-index: 1;
 
 }
 
@@ -80,6 +121,7 @@ ul {
     top: 25%;
     top: calc(50% - 24px);
     left: calc(50% - 24px);
+    z-index: 2;
 
 }
 
@@ -111,10 +153,8 @@ li {
     /* bottom: 0; */
     top: 116%;
     transition: 3s;
-    transition-delay: 1s;
+    /* transition-delay: 1s; */
     /* transition-property (all) , transition-duration , transition-delay , transition-timing-function */
-
-
 }
 
 li:hover .link-line {
@@ -136,7 +176,6 @@ button {
     right: 100%;
     top: 0;
     transition: 0.5s;
-
 }
 
 .overflow-hidden {
