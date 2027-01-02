@@ -1,0 +1,56 @@
+/* ==> @media = rule */
+/* type ==> screen , speetch , print , all */
+/* condition ==> max-width , min-width , range , orientation */
+/* breakpoint ==> screens size */
+
+
+/* https://getbootstrap.com/docs/5.2/layout/breakpoints/ */
+
+
+
+@media (max-width : 768.98px){
+    .w-30{
+        width: 48%;
+    }
+}
+/* 0 : 575.98 */
+@media (max-width: 575.98px){
+    .w-30{
+        width: 100%;
+    }
+    h2{
+        font-size: 1.2rem;
+    }
+    .d-sm-none{
+        /* display: none; */
+    }
+}
+
+
+@media (min-width: 800px){
+    .w-30{
+        background-color: teal;
+        color: white;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 1199.98px) { 
+
+    .bg-white{
+        background-color: goldenrod;
+    }
+ }
+
+ @media print {
+    .d-sm-none{
+        display: none;
+    }
+ }
+
+ @media (orientation: portrait){
+
+ }
+
+
+
